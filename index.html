@@ -5,13 +5,13 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#FBF6EF">
 <title>Universo del Quilling – Corso online in italiano</title>
-<meta name="description" content="Impara il Quilling da zero con 10 videolezioni in italiano. Crea quadretti, fiori, biglietti e decorazioni di Natale con strisce di carta.">
+<meta name="description" content="Impara il Quilling da zero con videolezioni in italiano. Crea quadretti, fiori, biglietti e decorazioni di Natale con strisce di carta.">
 <meta name="robots" content="index,follow">
 <link rel="canonical" href="https://universodelquilling.vercel.app/">
 <link rel="icon" href="assets/favicon.png" type="image/png">
 <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
 <meta property="og:title" content="Universo del Quilling – Corso online in italiano">
-<meta property="og:description" content="10 videolezioni passo passo per creare opere in Quilling, anche partendo da zero.">
+<meta property="og:description" content="Videolezioni passo passo per creare opere in Quilling, anche partendo da zero.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://universodelquilling.vercel.app/">
 <meta property="og:image" content="https://universodelquilling.vercel.app/assets/og-image.jpg">
@@ -84,26 +84,28 @@
 <header class="hero">
   <div class="wrap">
     <img class="hero-logo" src="assets/logo.webp" alt="Universo del Quilling" width="480" height="178" fetchpriority="high">
-    <h1>Crea la tua prima <em class="it">opera in Quilling</em> in pochi giorni, anche se non hai mai fatto lavori manuali</h1>
-    <p class="sub">Con strisce di carta, un po' di colla e <strong> videolezioni passo passo</strong>, impari a creare quadretti, fiori, biglietti e decorazioni di Natale che sembrano fatti da un'artista. A casa tua, con i tuoi tempi, spendendo pochissimo.</p>
+    <h1>Crea la tua prima opera di Quilling <em class="it">entro questa settimana</em> — anche se non hai mai fatto un lavoro manuale</h1>
+    <p class="sub">Con <strong>videolezioni passo passo in italiano</strong> e il metodo dei modelli, incolli ogni striscia nel suo posto: la prima opera è pronta in pochi giorni. Già scelto da <strong>oltre 3.000 alunne</strong>.</p>
+
+    <a href="#offerta" class="btn pulse" style="margin:20px 0 0">Inizia subito — solo 19 €<small>Accesso immediato · Garanzia 30 giorni · Nessun abbonamento</small></a>
+    <div class="trust" style="margin:12px 0 20px">
+      <span><svg class="ic"><use href="#i-shield"/></svg>Garanzia 30 giorni</span>
+      <span><svg class="ic"><use href="#i-lock"/></svg>Pagamento sicuro</span>
+      <span><svg class="ic"><use href="#i-check"/></svg>Nessun abbonamento</span>
+    </div>
 
     <div class="hero-media">
       <video id="heroVideo" data-src="assets/videohero-web.mp4" poster="assets/videohero-poster.webp" width="576" height="720" autoplay muted loop playsinline disablepictureinpicture preload="none" aria-label="Mani che creano una peonia in Quilling"></video>
     </div>
 
     <ul class="checks">
-      <li><svg class="ic"><use href="#i-coil"/></svg>videolezioni in italiano, dal primo rotolino alla rifinitura</li>
+      <li><svg class="ic"><use href="#i-coil"/></svg>Videolezioni in italiano, dal primo rotolino alla rifinitura</li>
       <li><svg class="ic"><use href="#i-coil"/></svg>Metodo con modelli: incolli ogni striscia al suo posto, come completare un disegno</li>
       <li><svg class="ic"><use href="#i-coil"/></svg>Un kit di materiale basta per circa 90 opere</li>
       <li><svg class="ic"><use href="#i-coil"/></svg>Accesso immediato, dal telefono o dal computer</li>
     </ul>
 
     <a href="#offerta" class="btn pulse">Voglio iniziare ora<small>Pagamento unico · Accesso immediato</small></a>
-    <div class="trust">
-      <span><svg class="ic"><use href="#i-shield"/></svg>Garanzia 30 giorni</span>
-      <span><svg class="ic"><use href="#i-lock"/></svg>Pagamento sicuro</span>
-      <span><svg class="ic"><use href="#i-check"/></svg>Nessun abbonamento</span>
-    </div>
 
     <div class="proof">
       <div class="avatars">
@@ -127,32 +129,6 @@
   <p class="tap-hint"><svg class="ic"><use href="#i-touch"/></svg>Tocca un'opera per vederla da vicino</p>
 </section>
 
-<!-- ============ INTERAZIONE: PRIMA OPERA ============ -->
-<section>
-  <div class="wrap">
-    <div class="sec-head">
-      <div class="label"><svg class="ic"><use href="#i-coil"/></svg>Una domanda veloce</div>
-      <h2>Qual è la <em class="it">prima opera</em> che vuoi creare?</h2>
-      <p>Tocca quella che ti piace di più.</p>
-    </div>
-    <div class="pick" id="pick">
-      <button type="button" data-k="natale"><img decoding="async" src="assets/pick-natale.webp" alt="" width="440" height="440" loading="lazy">Decorazioni di Natale</button>
-      <button type="button" data-k="nomi"><img decoding="async" src="assets/pick-nomi.webp" alt="" width="440" height="440" loading="lazy">Quadretti con il nome</button>
-      <button type="button" data-k="bomb"><img decoding="async" src="assets/pick-biglietti.webp" alt="" width="440" height="440" loading="lazy">Bomboniere e biglietti</button>
-      <button type="button" data-k="relig"><img decoding="async" src="assets/pick-religioso.webp" alt="" width="440" height="440" loading="lazy">Quadretti religiosi</button>
-      <button type="button" data-k="fiori"><img decoding="async" src="assets/pick-fiori.webp" alt="" width="440" height="440" loading="lazy">Fiori in cornice</button>
-      <button type="button" data-k="vend"><img decoding="async" src="assets/peca-08.webp" alt="" width="540" height="675" loading="lazy">Piccole opere da vendere</button>
-    </div>
-    <div class="pick-answer" id="pickAnswer" hidden>
-      <div class="pick-bubble">
-        <img decoding="async" src="assets/larissa.webp" alt="" width="44" height="44">
-        <div><b>Larissa</b><p id="pickText"></p></div>
-      </div>
-      <a href="#offerta" class="btn pulse">Voglio iniziare ora</a>
-    </div>
-  </div>
-</section>
-
 <!-- ============ DOLORE ============ -->
 <section class="alt">
   <div class="wrap">
@@ -161,14 +137,14 @@
       <h2>Forse ti è già successo…</h2>
     </div>
     <ul class="pain">
-      <li>Vedi lavori bellissimi su Instagram e pensi: "io non ci riuscirei mai".</li>
-      <li>Hai provato con qualche video su YouTube, ma andava troppo veloce, era in un'altra lingua e saltava proprio i passaggi importanti.</li>
-      <li>Vorresti un hobby tutto tuo per staccare dalla routine, ma non sai da dove cominciare.</li>
-      <li>A ogni Natale, battesimo o comunione spendi un patrimonio in regali e bomboniere tutte uguali.</li>
+      <li>Scorri Instagram e vedi queste opere meravigliose — e pensi: <em>"bellissime, ma io non potrei mai farle così"</em>.</li>
+      <li>Hai provato qualche tutorial su YouTube: andava troppo veloce, era in un'altra lingua, e saltava sempre i passaggi più importanti.</li>
+      <li>Vorresti qualcosa di creativo tutto tuo — un'attività che ti faccia davvero staccare dalla routine, non solo un'altra cosa da guardare sul telefono.</li>
+      <li>A ogni Natale, battesimo o comunione spendi un sacco di soldi in regali tutti uguali che non emozionano nessuno.</li>
     </ul>
     <div class="relief">
-      <h3>Respira. Il problema non sei tu.</h3>
-      <p>La creatività non ti è mai mancata. Ti è mancato un <strong>metodo semplice, in italiano, mostrato dall'inizio alla fine</strong>. È esattamente quello che trovi nell'Universo del Quilling.</p>
+      <h3>Non è un problema tuo.</h3>
+      <p>Ti è mancato un <strong>metodo semplice, in italiano, mostrato dall'inizio alla fine</strong> — senza saltare nulla. È esattamente quello che trovi nell'Universo del Quilling.</p>
     </div>
   </div>
 </section>
@@ -195,6 +171,7 @@
         <h3>Serve essere portata? <em class="it">No.</em></h3>
         <p>Lavori sopra un <strong>modello stampato</strong>: arrotoli e modelli le strisce e incolli ognuna nel punto indicato, come se stessi completando un disegno.</p>
         <p>Ogni opera del corso segue lo stesso procedimento. Dopo la prima, <strong>le successive diventano sempre più facili</strong>. Tante alunne non avevano mai fatto nessun lavoro manuale prima.</p>
+        <p class="mt"><strong>Materiale: meno di 40 centesimi a opera.</strong> Un kit completo su Amazon con 900 strisce e tutti gli attrezzi costa circa 32 € — sufficiente per quasi 90 opere.</p>
       </div>
     </div>
   </div>
@@ -209,7 +186,7 @@
     </div>
     <div class="app">
       <div class="app-top"><img decoding="async" src="assets/larissa.webp" alt="" width="40" height="40"><div><b>Universo del Quilling</b><span>con Larissa Nakamura</span></div></div>
-      <div class="app-row"><div class="app-ico"><svg class="ic"><use href="#i-play"/></svg></div><div><h3>videolezioni passo passo</h3><p>Mi vedi realizzare ogni opera, dal primo rotolino alla rifinitura, e la fai insieme a me.</p></div></div>
+      <div class="app-row"><div class="app-ico"><svg class="ic"><use href="#i-play"/></svg></div><div><h3>Videolezioni passo passo</h3><p>Mi vedi realizzare ogni opera, dal primo rotolino alla rifinitura, e la fai insieme a me.</p></div></div>
       <div class="app-row"><div class="app-ico"><svg class="ic"><use href="#i-frame"/></svg></div><div><h3>Opere per tutti i gusti</h3><p>Quadretti decorativi e religiosi, fiori, biglietti, inviti, portachiavi, accessori e bomboniere.</p></div></div>
       <div class="app-row"><div class="app-ico"><svg class="ic"><use href="#i-clock"/></svg></div><div><h3>Piano nell'app <span class="tag-c">Completo</span></h3><p>Le lezioni organizzate in base al tempo che hai ogni giorno.</p></div></div>
       <div class="app-row"><div class="app-ico"><svg class="ic"><use href="#i-palette"/></svg></div><div><h3>Idee e ispirazioni <span class="tag-c">Completo</span></h3><p>Abbinamenti di colori e modelli per non restare mai senza sapere cosa creare.</p></div></div>
@@ -217,26 +194,6 @@
       <div class="app-row"><div class="app-ico"><svg class="ic"><use href="#i-inf"/></svg></div><div><h3>Accesso a vita <span class="tag-c">Completo</span></h3><p>Guarda le lezioni quando vuoi e quante volte vuoi, per sempre.</p></div></div>
     </div>
     <div class="mt"><a href="#offerta" class="btn">Voglio il mio accesso</a></div>
-  </div>
-</section>
-
-<!-- ============ MATERIALE ============ -->
-<section>
-  <div class="wrap">
-    <div class="sec-head">
-      <div class="label"><svg class="ic"><use href="#i-coil"/></svg>E il materiale?</div>
-      <h2>Meno di <em class="it">40 centesimi</em> a opera</h2>
-      <p>Un kit completo su Amazon ha già tutto: 900 strisce e gli attrezzi.</p>
-    </div>
-
-    <div class="browser">
-      <div class="browser-bar"><span></span><span></span><span></span><div class="browser-url"><svg class="ic"><use href="#i-lock"/></svg>amazon.it</div></div>
-      <img decoding="async" src="assets/kit-titolo.webp" alt="TUPARKA 19 Pcs Quilling Carta Kit, 45 colori, 900 strisce, 4,5 stelle, 32,92 €" width="560" height="200" loading="lazy">
-      <img decoding="async" src="assets/kit-foto.webp" alt="Contenuto del kit: strisce colorate, attrezzi, forbici, pinzette, tavole per le forme" width="520" height="500" loading="lazy">
-    </div>
-
-    <p class="calc-line">32,92 € ÷ circa 90 opere = <b>0,37 € a opera</b></p>
-    <p class="small muted center">Prezzo rilevato su Amazon.it, novembre 2026.</p>
   </div>
 </section>
 
@@ -276,7 +233,33 @@
         <div class="test-top"><img decoding="async" src="assets/dep-luana.webp" alt="" width="42" height="42" loading="lazy"><div><div class="test-name">Luana M.</div><div class="stars" data-stars></div></div></div></div>
     </div>
     <button type="button" class="more-btn" id="moreTests">Mostra altre recensioni</button>
-    <p class="small muted center mt">Testimonianze di alunne della prima edizione del corso, tradotte in italiano. I risultati variano da persona a persona e non c'è garanzia di vendite o guadagni.</p>
+    <p class="small muted center mt">Testimonianze delle alunne del corso. I risultati variano da persona a persona e non c'è garanzia di vendite o guadagni.</p>
+  </div>
+</section>
+
+<!-- ============ INTERAZIONE: PRIMA OPERA ============ -->
+<section>
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="label"><svg class="ic"><use href="#i-coil"/></svg>Scegli la tua prima opera</div>
+      <h2>Quale sarà <em class="it">la tua prima opera</em>?</h2>
+      <p>Tocca quella che vuoi imparare a creare per prima — la trovi nel corso, passo passo.</p>
+    </div>
+    <div class="pick" id="pick">
+      <button type="button" data-k="natale"><img decoding="async" src="assets/pick-natale.webp" alt="" width="440" height="440" loading="lazy">Decorazioni di Natale</button>
+      <button type="button" data-k="nomi"><img decoding="async" src="assets/pick-nomi.webp" alt="" width="440" height="440" loading="lazy">Quadretti con il nome</button>
+      <button type="button" data-k="bomb"><img decoding="async" src="assets/pick-biglietti.webp" alt="" width="440" height="440" loading="lazy">Bomboniere e biglietti</button>
+      <button type="button" data-k="relig"><img decoding="async" src="assets/pick-religioso.webp" alt="" width="440" height="440" loading="lazy">Quadretti religiosi</button>
+      <button type="button" data-k="fiori"><img decoding="async" src="assets/pick-fiori.webp" alt="" width="440" height="440" loading="lazy">Fiori in cornice</button>
+      <button type="button" data-k="vend"><img decoding="async" src="assets/peca-08.webp" alt="" width="540" height="675" loading="lazy">Piccole opere da vendere</button>
+    </div>
+    <div class="pick-answer" id="pickAnswer" hidden>
+      <div class="pick-bubble">
+        <img decoding="async" src="assets/larissa.webp" alt="" width="44" height="44">
+        <div><b>Larissa</b><p id="pickText"></p></div>
+      </div>
+      <a href="#offerta" class="btn pulse">Voglio iniziare ora</a>
+    </div>
   </div>
 </section>
 
@@ -301,7 +284,7 @@
   <div class="wrap wide">
     <div class="sec-head">
       <div class="label"><svg class="ic"><use href="#i-coil"/></svg>Scegli il tuo pacchetto</div>
-      <h2>Inizia oggi, con il <em class="it">prezzo di lancio</em></h2>
+      <h2>Entra oggi, mentre il prezzo <em class="it">è ancora 19 €</em></h2>
       <p>L'offerta scade tra <b id="timer2" style="color:var(--wine);font-variant-numeric:tabular-nums">--:--:--</b></p>
     </div>
     <div class="plans">
@@ -309,11 +292,11 @@
       <div class="plan">
         <div class="plan-name">Pacchetto Base</div>
         <h3>Solo le lezioni</h3>
-        <div class="plan-img"><img decoding="async" src="assets/planobase.webp" alt="Pacchetto Base: 10 videolezioni di Quilling" width="800" height="800" loading="lazy"></div>
+        <div class="plan-img"><img decoding="async" src="assets/planobase.webp" alt="Pacchetto Base: videolezioni di Quilling" width="800" height="800" loading="lazy"></div>
         <div class="plan-price"><span class="amt">9<sup>€</sup></span></div>
         <p class="plan-note">Pagamento unico</p>
         <ul>
-          <li><svg class="ic"><use href="#i-check"/></svg>videolezioni passo passo</li>
+          <li><svg class="ic"><use href="#i-check"/></svg>Videolezioni passo passo</li>
           <li><svg class="ic"><use href="#i-check"/></svg>Metodo con modelli</li>
           <li><svg class="ic"><use href="#i-check"/></svg>Accesso per 6 mesi</li>
           <li class="no"><svg class="ic"><use href="#i-x"/></svg>Piano nell'app</li>
@@ -330,10 +313,10 @@
         <div class="plan-name">Pacchetto Completo</div>
         <h3>Tutto l'Universo del Quilling</h3>
         <div class="plan-img"><img decoding="async" src="assets/planocompleto.webp" alt="Pacchetto Completo: videolezioni, piano nell'app e 4 bonus" width="800" height="800" loading="lazy"></div>
-        <div class="plan-price"><s>221 €</s><span class="amt">19<sup>€</sup></span></div>
+        <div class="plan-price"><span class="amt">19<sup>€</sup></span></div>
         <p class="plan-note">Pagamento unico · nessun abbonamento</p>
         <ul>
-          <li><svg class="ic"><use href="#i-check"/></svg><span><strong>videolezioni passo passo</strong></span></li>
+          <li><svg class="ic"><use href="#i-check"/></svg><span><strong>Videolezioni passo passo</strong></span></li>
           <li><svg class="ic"><use href="#i-check"/></svg>Metodo con modelli</li>
           <li><svg class="ic"><use href="#i-check"/></svg><span><strong>Piano nell'app</strong> in base al tuo tempo</span></li>
           <li><svg class="ic"><use href="#i-check"/></svg>Idee e ispirazioni di colori e modelli</li>
@@ -410,14 +393,14 @@
   <div class="wrap center">
     <h2>La tua prima opera può essere pronta <em class="it">questa settimana</em></h2>
     <ul class="recap">
-      <li><svg class="ic"><use href="#i-check"/></svg>Video lezioni in italiano, passo dopo passo</li>
+      <li><svg class="ic"><use href="#i-check"/></svg>Videolezioni in italiano, passo passo</li>
       <li><svg class="ic"><use href="#i-check"/></svg>Metodo con modelli, anche da zero</li>
       <li><svg class="ic"><use href="#i-check"/></svg>Piano nell'app, idee ed extra per vendere</li>
       <li><svg class="ic"><use href="#i-check"/></svg>4 bonus in regalo</li>
       <li><svg class="ic"><use href="#i-check"/></svg>Accesso a vita · pagamento unico</li>
       <li><svg class="ic"><use href="#i-check"/></svg>Garanzia di 30 giorni</li>
     </ul>
-    <a href="#" class="btn pulse" data-checkout="completo">Sì, voglio il Pacchetto Completo a 19 €</a>
+    <a href="#" class="btn pulse" data-checkout="completo">Sì, voglio il mio accesso — solo 19 €<small>Pagamento unico · Garanzia 30 giorni</small></a>
     <p class="small mt" style="color:#d8c8bb">Prezzo di lancio valido fino a mezzanotte · scade tra <b id="timer3">--:--:--</b></p>
   </div>
 </section>
