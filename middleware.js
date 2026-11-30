@@ -14,7 +14,7 @@
    ===================================================================== */
 const ATIVO = true;
 const QUIZ = 50;
-const MODO = "rewrite";
+const MODO = "redirect";
 const COOKIE = "uq_ab_v1";
 const DIAS = 90;
 
